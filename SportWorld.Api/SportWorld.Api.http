@@ -1,0 +1,6 @@
+@SportWorld.Api_HostAddress = http://localhost:5073
+
+GET {{SportWorld.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

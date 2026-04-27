@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SportWorld.Api", "SportWorld.Api.csproj", "{71BC5BDA-839C-3CCA-C8F2-82797D9F0805}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71BC5BDA-839C-3CCA-C8F2-82797D9F0805}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71BC5BDA-839C-3CCA-C8F2-82797D9F0805}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71BC5BDA-839C-3CCA-C8F2-82797D9F0805}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71BC5BDA-839C-3CCA-C8F2-82797D9F0805}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DFE433D8-7BD4-4429-BE47-E5EA34366A31}
+	EndGlobalSection
+EndGlobal
